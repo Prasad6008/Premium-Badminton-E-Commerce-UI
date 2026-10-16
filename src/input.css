@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Neusa-Black";
+  src: url("/fonts/Neusa-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fiolex";
+  src: url("/fonts/Fixlgirl.TTF") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-neusa-black: "Neusa-Black", sans-serif;
+  --font-fiolex: "Fiolex", sans-serif;
+}
